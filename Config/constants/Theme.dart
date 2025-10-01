@@ -1,6 +1,6 @@
 
 import 'package:flutter/material.dart';
-import 'package:newsapp/constants/Colors.dart';
+import 'Colors.dart';
 
 var lightTheme = ThemeData(
   useMaterial3: true,
